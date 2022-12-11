@@ -42,7 +42,7 @@ Windows 用户： 自带
 因为 MCL 的交互似乎有点问题，所以接下来我们需要先启动 Mirai，登录好你的机器人QQ，配置自动登录。
 
 ```bash
-docker-compose run -rm mirai
+docker-compose run --rm mirai
 ```
 当你看见终端出现
 ```
