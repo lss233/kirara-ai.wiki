@@ -49,7 +49,7 @@ docker-compose run --rm mirai
 2022-12-10 04:30:19 I/MCL Addon: iTXTech MCL Version: 2.1.2-61c8bd8
 2022-12-10 04:30:19 W/MCL Addon: iTXTech Soyuz 未安装，Soyuz MCL Handler 特性已禁用
 2022-12-10 04:30:19 I/main: 3 plugin(s) enabled.
-2022-12-10 04:30:19 I/main: Auto-login 2956927341
+2022-12-10 04:30:19 I/main: Auto-login _________
 2022-12-10 04:30:20 W/stderr: ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
 >
 ```
