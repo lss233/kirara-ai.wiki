@@ -63,7 +63,7 @@ login <机器人QQ号> <机器人密码> ANDROID_PAD
 
 当机器人账号登录成功以后，执行
 ```
-autologin add <机器人QQ号> <机器人密码> MD5
+autologin add <机器人QQ号> <机器人密码>
 autologin setConfig <机器人QQ号> protocol ANDROID_PAD
 ```
 让 Mirai 可以自动登录。
