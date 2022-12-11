@@ -42,7 +42,7 @@ Windows 用户： 自带
 因为 MCL 的交互似乎有点问题，所以接下来我们需要先启动 Mirai，登录好你的机器人QQ，配置自动登录。
 
 ```bash
-docker-compose run mirai
+docker-compose run -rm mirai
 ```
 当你看见终端出现
 ```
@@ -63,7 +63,8 @@ login <机器人QQ号> <机器人密码> ANDROID_PAD
 
 当机器人账号登录成功以后，执行
 ```
-autologin add <机器人QQ号> <机器人密码> ANDROID_PAD
+autologin add <机器人QQ号> <机器人密码> MD5
+autologin setConfig <机器人QQ号> protocol ANDROID_PAD
 ```
 让 Mirai 可以自动登录。
 
