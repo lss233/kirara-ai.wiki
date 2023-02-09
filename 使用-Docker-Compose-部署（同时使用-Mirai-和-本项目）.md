@@ -96,13 +96,15 @@ adapterSettings:
 ```
 
 # 6. 配置本项目
-复制一份 `config.example.json`， 命名为 `config.json`，然后打开编辑。  
+复制一份 `config.example.cfg`， 命名为 `config.cfg`，然后打开编辑。  
 编辑的教程和[这里一样](https://github.com/lss233/chatgpt-mirai-qq-bot#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)。
 只不过有些地方这么填：
-```jsonc
-        "api_key": "CHANGEME", // 上面改了的化这里也记得改哈
-        "http_url": "http://mirai:8080", // mirai-http-api 中的 http 回调地址
-        "ws_url": "http://mirai:8080" // mirai-http-api 中的 ws 回调地址
+```properties
+
+# 以下设置如果不懂 无需理会
+api_key = "1234567890" # mirai-http-api 中的 verifyKey
+http_url = "http://localhost:8080" # mirai-http-api 中的 http 回调地址
+ws_url = "http://localhost:8080"# mirai-http-api 中的 ws 回调地址
 ```
 
 # 7. 启动！
