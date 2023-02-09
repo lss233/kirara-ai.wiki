@@ -77,7 +77,7 @@ adapters:
   - ws
 debug: true
 enableVerify: true
-verifyKey: CHANGEME # 这个是可以改的，改了之后要记得，下面要用
+verifyKey: 1234567890
 singleMode: false
 cacheSize: 4096
 persistenceFactory: 'built-in'
