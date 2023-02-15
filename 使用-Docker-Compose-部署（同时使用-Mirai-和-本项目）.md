@@ -143,7 +143,7 @@ docker-compose stop mirai
 2. 手动启动 Mirai
 
 ```bash
-docker-compose run mirai
+docker-compose run --rm mirai
 ```
 
 然后参考步骤 4 搞定它。   
