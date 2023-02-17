@@ -35,7 +35,7 @@ Windows 用户： 自带
 
 # 3. 下载 docker-compose.yaml
 
-找个空旷的位置（空的文件夹），新建一个名为 `docker-compose.yaml` 的文件，然后把[这里面](https://github.com/lss233/chatgpt-mirai-qq-bot/blob/master/docker-compose.yaml)的内容丢进去。
+找个空旷的位置（空的文件夹），新建一个名为 `docker-compose.yaml` 的文件，然后把[这里面](https://github.com/lss233/chatgpt-mirai-qq-bot/blob/browser-version/docker-compose.yaml)的内容丢进去。
 
 # 4. 配置 Mirai
 
