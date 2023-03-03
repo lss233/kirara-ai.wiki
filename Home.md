@@ -1,1 +1,1 @@
-Welcome to the chatgpt-mirai-qq-bot wiki!
+你可以在右边寻找你想要的功能！
