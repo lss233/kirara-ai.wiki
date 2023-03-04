@@ -11,7 +11,7 @@
 * chatgpt-api - OpenAI ChatGPT API 版
 * bing - 微软 Bing GPT
 
-## 2. `文字模式`  
+## 2. `文本模式`  
 开启后，接下来的消息都用文字的方式回复。  
 
 ## 3. `图片模式`
