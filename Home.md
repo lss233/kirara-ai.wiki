@@ -9,8 +9,9 @@
 目前支持的有： 
 * chatgpt-web - OpenAI ChatGPT 网页版
 * chatgpt-api - OpenAI ChatGPT API 版
-* bing - 微软 Bing GPT
-
+* bing-c  - New Bing (新必应对话风格-创造力)
+* bing-p  - New Bing (新必应对话风格-精确)
+* bing-b  - New Bing (新必应对话风格-平衡)
 ## 2. `文本模式`  
 开启后，接下来的消息都用文字的方式回复。  
 
