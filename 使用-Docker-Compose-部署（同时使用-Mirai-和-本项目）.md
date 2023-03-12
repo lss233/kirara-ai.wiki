@@ -73,26 +73,25 @@ autologin setConfig <机器人QQ号> protocol ANDROID_PAD
 编辑 `mirai/config/net.mamoe.mirai-api-http/setting.yml`，填入以下内容：
 ```yaml
 adapters:
-  - http
-  - ws
-debug: true
+ - reverse-ws
+
 enableVerify: true
 verifyKey: 1234567890
-singleMode: false
-cacheSize: 4096
-persistenceFactory: 'built-in'
-adapterSettings:
-  ## HTTP 服务的主机, 端口和跨域设置
-  http:
-    host: mirai
-    port: 8080
-    cors: ["*"]
 
-  ## Websocket 服务的主机, 端口和事件同步ID设置
-  ws:
-    host: mirai
-    port: 8080
-    reservedSyncId: -1
+debug: false
+
+singleMode: false
+
+cacheSize: 4096
+
+adapterSettings:
+  reverse-ws:
+    ## 远端 websocket server 地址配置
+    destinations:
+    - host: chatgpt
+      port: 8554
+      path: /
+      protocol: ws
 ```
 
 # 6. 配置本项目
