@@ -8,6 +8,6 @@
 
 复制 `Cookie:` 后面的所有文本，他们就是你的 Cookie。 
 
-你要确保 Cookie 中至少有 **BDUSS**、**BAIDUID**、**BIDUPSID **等字段，没有他们可能会出现 `请登录` 的错误。
+你要确保 Cookie 中至少有 **BDUSS**、**BAIDUID**、**BIDUPSID** 等字段，没有他们可能会出现 `请登录` 的错误。
 
 ![image](https://user-images.githubusercontent.com/8984680/227767069-2ff95944-df73-4dc6-afd7-328a73fb138a.png)
