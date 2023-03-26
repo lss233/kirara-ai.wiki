@@ -8,4 +8,4 @@
 
 复制 `Cookie:` 后面的所有文本，他们就是你的 Cookie。 
 
-![image](https://user-images.githubusercontent.com/8984680/227766762-90bf2ae4-4d3b-4742-81cd-9514dceae12b.png)
+![image](https://user-images.githubusercontent.com/8984680/227767069-2ff95944-df73-4dc6-afd7-328a73fb138a.png)
