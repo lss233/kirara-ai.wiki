@@ -45,6 +45,8 @@
 
 切换机器人语音的音色。  
 
+当 `xxx` 为 `关闭` 时，可以关闭语音功能。
+
 音色列表取决于你所使用的语音引擎。
 
 * Azure TTS 可以参考：  https://learn.microsoft.com/zh-CN/azure/cognitive-services/speech-service/language-support?tabs=tts#neural-voices
