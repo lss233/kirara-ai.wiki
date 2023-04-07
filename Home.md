@@ -30,6 +30,7 @@
 开启后，接下来的消息都用图片的方式回复。  
 
 ## 4. `图文混合模式`
+开启后，接下来的消息都用图文混合模式的方式回复。  
 
 2.2.5 版本起支持此功能。
 
@@ -49,8 +50,7 @@
 
 音色列表取决于你所使用的语音引擎。
 
-* Azure TTS 可以参考：  https://learn.microsoft.com/zh-CN/azure/cognitive-services/speech-service/language-support?tabs=tts#neural-voices
-* VITS 引擎支持正在加入中……
+详情请阅读：[使用教程](https://chatgpt-qq.lss233.com/pei-zhi-wen-jian-jiao-cheng/wen-zi-zhuan-yu-yin)
 
 ## 6. `重置会话`  
 
@@ -71,6 +71,11 @@
 通过 DALLE 进行 AI 画图(需要你设置 OpenAI 的 api_key)
 
 在 2.2.5 版本开始，当 AI 模型为 文心一言时，将使用文心一言的画图功能。  
+
+## 10. `.预设列表`
+
+查看机器人目前支持的预设。 
+
 
 # 管理员命令
 
