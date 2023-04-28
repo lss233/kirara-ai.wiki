@@ -6,4 +6,4 @@
 * 在页面上随便点击一个对话窗口，或者给 AI 发送消息 接下来，你可以在这里找到 Cookie：
 * 复制 Cookie: 后面的所有文本，他们就是你的 Cookie。
 
-![image](https://user-images.githubusercontent.com/8984680/228401308-f20b0484-143f-4010-993b-57f204d60dbc.png)
+![image](https://user-images.githubusercontent.com/8984680/235232437-3bb57cea-bf70-4d3d-8496-f37abc82ba85.png)
