@@ -16,12 +16,14 @@
 在 2.2.5 开始，还支持：  
 * yiyan - 百度 文心一言 网页版
 * chatglm-api - 清华 ChatGLM-API 接口
-* sage - POE Sage 模型
-* beaver - POE GPT4 模型
-* claude2 - POE Claude2 模型
-* claude - POE Claude 模型
-* chinchilla - POE ChatGPT 模型
-* nutria - POE Dragonfly 模型
+* poe-sage - POE Sage 模型
+* poe-beaver - POE GPT4 模型
+* poe-claude2 - POE Claude2 模型
+* poe-claude - POE Claude 模型
+* poe-chinchilla - POE ChatGPT 模型
+* poe-nutria - POE Dragonfly 模型
+在 2.4.0 开始，支持：
+* slack-claude - Slack 版的 Claude
 
 ## 2. `文本模式`  
 开启后，接下来的消息都用文字的方式回复。  
