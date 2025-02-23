@@ -1,3 +1,6 @@
+> 此教程已过时， 本项目已不再支持 Mirai，我们也不建议大家继续使用此方法部署。
+> 关于本项目最新的 Docker Compose 部署方法请移步至 [快速开始](https://kirara-docs.app.lss233.com/guide/getting-started.html)
+
 这个教程适合第一次使用 Mirai 的用户。    
 
 本教程将会教你如何安装 Docker、 Docker-compose，以及使用本项目提供的 `docker-compose.yaml` 启动 Mirai + 本项目。  
